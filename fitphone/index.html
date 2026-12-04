@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitPhone — find and compare smartphones | Prism Interactive</title>
+  <meta name="description" content="FitPhone helps you pick a smartphone for your budget and needs and compare any two models side by side: performance, camera, battery, eSIM and regional versions." />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="FitPhone — find and compare smartphones" />
+  <meta property="og:description" content="Pick a smartphone for your budget and needs and compare any two models side by side." />
+  <meta property="og:image" content="https://prisminteractive-dev.github.io/fitphone/icon.png" />
+  <meta property="og:url" content="https://prisminteractive-dev.github.io/fitphone/" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0c0e13;
+      --card: #151922;
+      --text: #e8ecf4;
+      --muted: #9aa5b8;
+      --accent: #3b82f6;
+      --border: #242b38;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fb;
+        --card: #ffffff;
+        --text: #111827;
+        --muted: #4b5563;
+        --accent: #2563eb;
+        --border: #e5e7eb;
+      }
+    }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      padding: 16px 16px 40px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .top {
+      max-width: 780px;
+      margin: 0 auto 12px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .lang-switch button {
+      background: transparent;
+      color: var(--muted);
+      border: 0;
+      padding: 6px 14px;
+      font: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .lang-switch button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #fff;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-sizing: border-box;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .hero img {
+      width: 88px;
+      height: 88px;
+      border-radius: 20px;
+      flex: none;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 1.9rem;
+      line-height: 1.2;
+    }
+    .dev {
+      margin: 4px 0 0;
+      color: var(--muted);
+    }
+    .tagline {
+      font-size: 1.08rem;
+      margin: 22px 0 0;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 20px 0 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      box-sizing: border-box;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-secondary {
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    h2 {
+      font-size: 1.15rem;
+      line-height: 1.3;
+      margin-top: 1.6em;
+      color: var(--accent);
+    }
+    ul { padding-left: 1.2em; }
+    li { margin: 0.45em 0; }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+    a { color: var(--accent); }
+    footer {
+      max-width: 780px;
+      margin: 16px auto 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="lang-switch" role="group" aria-label="Language / Язык" hidden>
+      <button type="button" value="en" aria-pressed="true">EN</button>
+      <button type="button" value="ru" aria-pressed="false">RU</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="hero">
+      <img src="icon.png" width="88" height="88" alt="FitPhone icon" />
+      <div>
+        <h1>FitPhone</h1>
+        <p class="dev">Prism Interactive</p>
+      </div>
+    </header>
+
+    <section data-lang="en" lang="en">
+      <p class="tagline">Find the right smartphone for your budget and needs, and compare any two models side by side.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fitphone.compare">Open in Google Play</a>
+        <a class="btn btn-secondary" href="privacy-policy.html">Privacy Policy</a>
+      </div>
+
+      <h2>What FitPhone does</h2>
+      <ul>
+        <li><strong>Advisor.</strong> Set your budget and what matters to you (gaming, camera, battery life or compact size) and get matching models with a match score.</li>
+        <li><strong>Side-by-side comparison.</strong> Compare two phones or tablets from Apple, Samsung, Xiaomi and other brands with clear charts and spec tables.</li>
+        <li><strong>eSIM and regional versions.</strong> Check eSIM and SIM card support before you buy, and see where Global, European and Chinese versions may differ.</li>
+        <li><strong>Upgrade check.</strong> See what you actually gain by moving from your current device to a new one.</li>
+        <li><strong>Works offline.</strong> The whole catalog is built into the app; the internet is used only to show ads.</li>
+        <li><strong>Five languages.</strong> English, Russian, French, German and Spanish.</li>
+      </ul>
+
+      <h2>Support</h2>
+      <p>
+        Questions, ideas, or found a mistake in the specs? Write to us:
+        <a href="mailto:Prism.Interactive1@gmail.com">Prism.Interactive1@gmail.com</a>
+      </p>
+    </section>
+
+    <hr class="lang-sep" />
+
+    <section data-lang="ru" lang="ru">
+      <p class="tagline">Подберите смартфон под свой бюджет и задачи и сравните любые две модели бок о бок.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fitphone.compare">Открыть в Google Play</a>
+        <a class="btn btn-secondary" href="privacy-policy.html">Политика конфиденциальности</a>
+      </div>
+
+      <h2>Возможности</h2>
+      <ul>
+        <li><strong>Мастер подбора.</strong> Укажите бюджет и что для вас важно (игры, камера, автономность или компактность), и приложение покажет подходящие модели с процентом совпадения.</li>
+        <li><strong>Сравнение бок о бок.</strong> Сравнивайте два смартфона или планшета Apple, Samsung, Xiaomi и других брендов по понятным графикам и таблицам характеристик.</li>
+        <li><strong>eSIM и региональные версии.</strong> Узнайте до покупки, есть ли поддержка eSIM и физических SIM-карт и чем могут отличаться глобальная, европейская и китайская версии.</li>
+        <li><strong>Апгрейд.</strong> Посмотрите, что вы на самом деле получите, если смените своё устройство на новое.</li>
+        <li><strong>Работает без интернета.</strong> Весь каталог встроен в приложение, интернет нужен только для показа рекламы.</li>
+        <li><strong>Пять языков.</strong> Русский, английский, французский, немецкий и испанский.</li>
+      </ul>
+
+      <h2>Поддержка</h2>
+      <p>
+        Есть вопрос, идея или нашли ошибку в характеристиках? Напишите нам:
+        <a href="mailto:Prism.Interactive1@gmail.com">Prism.Interactive1@gmail.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>© 2026 Prism Interactive</footer>
+
+  <script>
+    (function () {
+      var titles = {
+        en: 'FitPhone — find and compare smartphones | Prism Interactive',
+        ru: 'FitPhone — подбор и сравнение смартфонов | Prism Interactive'
+      };
+      var buttons = document.querySelectorAll('.lang-switch button');
+      function show(lang) {
+        document.documentElement.lang = lang;
+        document.title = titles[lang];
+        document.querySelectorAll('section[data-lang]').forEach(function (s) {
+          s.hidden = s.getAttribute('data-lang') !== lang;
+        });
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b.value === lang));
+        });
+      }
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { show(b.value); });
+      });
+      document.querySelector('.lang-sep').hidden = true;
+      document.querySelector('.lang-switch').hidden = false;
+      var preferred = (navigator.language || 'en').toLowerCase();
+      show(preferred.indexOf('ru') === 0 ? 'ru' : 'en');
+    })();
+  </script>
+</body>
+</html>
